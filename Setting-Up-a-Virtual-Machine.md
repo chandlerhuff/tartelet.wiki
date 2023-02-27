@@ -240,4 +240,4 @@ Remove all applications from the Dock except Finder. Then add System Settings, T
 
 #### 8. Remove recent applications from the Dock
 
-Keep the Dock clean by removing recent applications. [Refer to "Enable fast user switching" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#6-enable-fast-user-switching)
+Keep the Dock clean by removing recent applications. [Refer to " Remove recent applications from the Dock" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#10-remove-recent-applications-from-the-dock)
