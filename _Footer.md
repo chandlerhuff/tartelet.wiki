@@ -1,0 +1,1 @@
+Tartelet is built with ❤️ by [Shape](https://shape.dk). Oh, and [we are hiring 🤗](https://careers.shape.dk)
