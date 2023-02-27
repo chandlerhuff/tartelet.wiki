@@ -71,9 +71,7 @@ It is important to change the password of the administrator account as you have 
 
 #### 3. Create a new account named "runner"
 
-Create an account named "runner" through the Users & Groups pane in System Settings. It is important that this is a standard account, that is, it should not be an administrator. We will use this account to run the Tartelet application. 
-
-The point of the runner account is to avoid using the administrator account as much as possible.
+Create an account named "runner" through the Users & Groups pane in System Settings. It is important that this is a standard account, that is, it should not be an administrator. We will use this account to run the Tartelet application.
 
 The account details are listed below.
 
