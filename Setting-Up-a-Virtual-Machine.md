@@ -130,26 +130,26 @@ We use [this Sketch template](https://github.com/shapehq/tartelet/raw/main/wiki/
 
 We will change the wallpaper of the runner account later.
 
-#### 8. Rearrange the Dock
-
-Remove all applications from the Dock except Finder. Then add System Settings and Terminal to the Dock. This reduces the clutter in the Dock and ensures we have the applications we need at hand.
-
-[🏞️ See the dock in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/administrator-dock.png?raw=true)
-
-#### 7. Disable automatic software updates
+#### 8. Disable automatic software updates
 
 Navigate to General -> Software Update in the System Settings app to ensure that updates are automatically downloaded but automatically installed.
 
 [🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/software-update-settings.png?raw=true)
 
-#### 9. Remove recent applications from the Dock
+#### 9. Rearrange the Dock
+
+Remove all applications from the Dock except Finder. Then add System Settings and Terminal to the Dock. This reduces the clutter in the Dock and ensures we have the applications we need at hand.
+
+[🏞️ See the dock in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/administrator-dock.png?raw=true)
+
+#### 10. Remove recent applications from the Dock
 
 Keep the Dock clean by removing recent applications. Follow the steps below to remove recent applications from the Dock.
 
 1. Navigate to the Desktop & Dock pane in the System Settings app.
 2. Disable the "Show recent applications in Dock" setting.
 
-#### 10. Disable sleep
+#### 11. Disable sleep
 
 Ensure that the computer does not go to sleep by running the following command in the Terminal app.
 
@@ -173,7 +173,7 @@ And run the following command to disable Display Sleep Timer altogether.
 sudo defaults write /Library/Preferences/com.apple.PowerManagement.{UID}.plist "AC Power" -dict-add "Display Sleep Timer" 0
 ```
 
-#### 11. Add runner account to sudoers file
+#### 12. Add runner account to sudoers file
 
 Before we start configuring the runner account we will need to add it to the sudoers file as we will install software that requires sudo permissions.
 
@@ -199,3 +199,45 @@ root            ALL = (ALL) ALL
 runner          ALL=(ALL:ALL) ALL
 %admin          ALL = (ALL) ALL
 ```
+
+### Configuring the Runner account
+
+We are done making changes on the administrator account and will not configure the runner account which is responsible for running the Tartelet app.
+
+#### 1. Log on to the runner account
+
+Log out of the administrator account and onto the runner account on the host machine.
+
+#### 2. Go through macOS' account setup
+
+The first thing you will be presented with after logging into the runner account is macOS' flow for setting up an account. Go through the flow by selecting the following options.
+
+1. "Not Now" when asked about Accessibility settings.
+2. "Continue" when informed about Data & Privacy.
+3. "Set Up Later" when asked to log in with an Apple ID.
+4. "Skip" when asked if you are sure that you want to skip signing in with an Apple ID.
+5. "Set Up Later" when asked to setup Screen Time.
+6. "Light" and then "Continue" when asked to choose the look of macOS.
+
+#### 3. Change the wallpaper
+
+Change the wallpaper of the runner account. The wallpaper should have been created when setting up the administrator account. [Refer to "Change the wallpaper" step of "Configuring the Administrator Account" for details.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#7-change-the-wallpaper)
+
+#### 4. Disable the screen saver
+
+Follow the steps below to disable the screen saver.
+
+1. Navigate to the Lock Screen pane in the System Settings app.
+2. Select "Never" for the "Start Screen Saver when inactive" setting.
+
+#### 6. Enable fast user switching
+
+Enable fast user switching to show the account name in the menu bar. [Refer to "Enable fast user switching" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#6-enable-fast-user-switching)
+
+#### 7. Rearrange the Dock
+
+Remove all applications from the Dock except Finder. Then add System Settings, Terminal, and Tartelet to the Dock. This reduces the clutter in the Dock and ensures we have the applications we need at hand.
+
+#### 8. Remove recent applications from the Dock
+
+Keep the Dock clean by removing recent applications. [Refer to "Enable fast user switching" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#6-enable-fast-user-switching)
