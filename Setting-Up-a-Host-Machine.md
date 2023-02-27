@@ -67,6 +67,17 @@ You should now se the screen of the rented machine and it will ask you to login 
 
 It is important to change the password of the administrator account as you have just received it in plain text in an e-mail. Do this through the Users & Groups pane in the System Settings app.
 
+#### 3. Change the name of the machine
+
+Change the name of the machine by following the steps below.
+
+1. Select the General pane in the System Settings app.
+2. Select About.
+3. Click the name of the machine.
+4. Enter the new name. This should be the same as the name assigned to the machine on MacStadium.
+
+Changing the name of the machine makes it easier to identify the machine, for example when connecting to it through VNC.
+
 #### 3. Create a new account named "runner"
 
 Create an account named "runner" through the Users & Groups pane in System Settings. It is important that this is a standard account, that is, it should not be an administrator. We will use this account to run the Tartelet application.
