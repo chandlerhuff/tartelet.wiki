@@ -1,5 +1,3 @@
-# Setting Up a Host Machine
-
 The following document describes in detail how we are configuring our host machines at [Shape](https://shape.dk).
 
 These details are provided as guidance both for ourselves so we can remember how to replicate ourselves and for people who want to be taken through the entire process of configuring a host machine.
@@ -115,7 +113,34 @@ Enable fast user switching to show the account name in the menu bar. This is ano
 2. Scroll down to the Fast User Switching settings.
 3. Select "Account Name" for the "Show in Menu Bar" setting.
 
-#### 7. Change the wallpaper
+#### 7. Disable automatic software updates
+
+Disable automatic software updates by following the steps below.
+
+1. Navigate to the General pane in the System Settings app.
+2. Select Software Update.
+3. Select the info icon next to "Automatic updates".
+4. Verify that "Check for updates" is enabled.
+5. Verify that "Download new updates when available" is enabled.
+6. Verify that "Install macOS updates" is disabled.
+7. Verify that "Install application updates from the App Store" is disabled.
+8. Verify that "Install Security Responses and system files" is enabled.
+
+[🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/software-update-settings.png?raw=true)
+
+#### 8. Enable Remote Login for all accounts
+
+Ensure Remote Login is enabled for all accounts. This enables us to log into the runner account using SSH. Follow the steps below to enable Remote Login for all accounts.
+
+1. Navigate to the General pane in the System Settings app.
+2. Select Sharing.
+3. Verify that Remote Login is enabled.
+4. Select the info icon next to Remote Login.
+5. Select "All users" for the "Allow access for" setting.
+
+[🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/remote-login.png?raw=true)
+
+#### 9. Change the wallpaper
 
 Change the wallpaper of the administrator account. We use the following wallpapers for the accounts.
 
@@ -129,12 +154,6 @@ Writing the name of the machine on the wallpaper and the account name on the wal
 We use [this Sketch template](https://github.com/shapehq/tartelet/raw/main/wiki/setting-up-a-virtual-machine/host-machine-wallpapers.sketch) to create the wallpapers for both accounts. Once a wallpaper is created, it can be exported and dragged onto the VNC session to transfer it to the host machine. Then right-click the image to set it as wallpaper.
 
 We will change the wallpaper of the runner account later.
-
-#### 8. Disable automatic software updates
-
-Navigate to General -> Software Update in the System Settings app to ensure that updates are automatically downloaded but automatically installed.
-
-[🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/software-update-settings.png?raw=true)
 
 #### 9. Rearrange the Dock
 
