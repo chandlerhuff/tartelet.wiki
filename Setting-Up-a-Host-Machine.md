@@ -262,7 +262,7 @@ Follow the steps below to disable the screen saver.
 
 #### 6. Enable fast user switching
 
-Enable fast user switching to show the account name in the menu bar. [Refer to "Enable fast user switching" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#7-enable-fast-user-switching)
+Enable fast user switching to show the account name in the menu bar. [Refer to "Enable fast user switching" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Host-Machine#7-enable-fast-user-switching)
 
 #### 8. Install Homebrew
 
@@ -294,7 +294,7 @@ Remove all applications from the Dock except Finder. Then add System Settings, T
 
 #### 8. Remove recent applications from the Dock
 
-Keep the Dock clean by removing recent applications. [Refer to "Remove recent applications from the Dock" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#11-remove-recent-applications-from-the-dock)
+Keep the Dock clean by removing recent applications. [Refer to "Remove recent applications from the Dock" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Host-Machine#12-remove-recent-applications-from-the-dock)
 
 ## Next Steps
 
