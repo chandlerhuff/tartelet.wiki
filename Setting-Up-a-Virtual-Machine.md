@@ -9,7 +9,7 @@ That said, these steps are not stricly needed for configuring Tartelet as your s
 
 We rent our machines from [MacStadium](https://www.macstadium.com).
 
-[🏞️ See an example configuration in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/selecting-a-machine.png?raw=true)
+[🏞️ See an example configuration in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/selecting-a-machine.png?raw=true)
 
 #### 1. Choose the location
 
@@ -32,7 +32,7 @@ When renting a machine, make sure to choose a machine with an Apple Silicon chip
 
 Make sure to rename the machine so it is distinguishable from other machines. We name our machines after characters in the [Frozen Disney movie](https://disney.fandom.com/wiki/Frozen#Cast).
 
-[🏞️ See an example in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/renaming-the-machine.png?raw=true)
+[🏞️ See an example in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/renaming-the-machine.png?raw=true)
 
 #### 5. Take note of the credentials
 
@@ -53,11 +53,17 @@ We store these credentials in a vault in 1Password. It is **important** that the
 
 The following section describes the nitty gritty details of configuring the machine. We follow these steps closely so all of our machines are configured in the same way.
 
+### Configuring the Administrator Account
+
+All changes in the following section are made while logged onto the administrator account on the host machine.
+
 #### 1. Connect to the Machine using the administrator account
 
 Use Finder to connect to the machine using VNC. Open Finder and select Go -> Connect to Server (⌘K) in the menu bar. Enter `vnc://administartor@{YOUR IP ADDRESS}` in the address field. You will be asked to enter the password of the administrator account.
 
 You should now se the screen of the rented machine and it will ask you to login using the administrator account. Enter the password to login.
+
+[🏞️ See the dialog for connecting using VNC in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/connect-using-vnc.png?raw=true)
 
 #### 2. Change the password of the administrator account
 
@@ -80,10 +86,118 @@ The account details are listed below.
 |Verify|Re-enter the password
 |Password Hint|Leave blank|
 
+We will not configure this account just yet. First we finalize all configuration that needs to be done while logged into the administrator account and then we make the configurations needed on the runner account.
+
 #### 4. Change the avatars
 
-Change the avatars of both the administrator and the runner accounts.
+Change the avatars of both the administrator and the runner accounts. We use the following avatars for the two accounts.
 
-We use the panda emoji on a purple background for the administrator account and the robot emoji on a blue background for the runner account. The avatars can be created using the standard emojis and colors in the avatar customizer.
+|Account|Avatar|
+|-|-|
+|administrator|👑 Crown emoji on a red background|
+|runner|🤖 Robot emoji on a red background|
 
-[🏞️ See the avatars in this image.](https://github.com/shapehq/tartelet/blob/main/wiki/select-account-avatars.png?raw=true)
+Both avatars can be created using the emojis and colors in the avatar picker.
+
+[🏞️ See the avatars in this image.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/select-account-avatars.png?raw=true)
+
+#### 5. Enable automatically logging in as the runner account
+
+In case the machine is restarted, we want it to automatically log in as the newly created runner account. Follow the steps below to enable that.
+
+1. Navigate to the Users & Groups pane in the System Settings app.
+2. Select "runner" for the "Automatically log in as" setting.
+3. Enter the password of the administrator and runner accounts when asked to do so.
+
+#### 6. Enable fast user switching
+
+Enable fast user switching to show the account name in the menu bar. This is another way to easily see which account we are logged into. Follow the steps below to add fast user switching.
+
+1. Navigate to the Control Center pane in the System Settings app.
+2. Scroll down to the Fast User Switching settings.
+3. Select "Account Name" for the "Show in Menu Bar" setting.
+
+#### 7. Change the wallpaper
+
+Change the wallpaper of the administrator account. We use the following wallpapers for the accounts.
+
+|Account|Wallpaper|
+|-|-|
+|administrator|Red wallpaper with the name of the machine and the account name written on it.|
+|runner|Blue wallpaper with the name of the machine and the account name written on it.|
+
+Writing the name of the machine on the wallpaper and the account name on the wallpaper makes it easy to identify a VNC session when multiple are active at the same time and reduces errors when managing multiple machines.
+
+We use [this Sketch template](https://github.com/shapehq/tartelet/raw/main/wiki/setting-up-a-virtual-machine/host-machine-wallpapers.sketch) to create the wallpapers for both accounts. Once a wallpaper is created, it can be exported and dragged onto the VNC session to transfer it to the host machine. Then right-click the image to set it as wallpaper.
+
+We will change the wallpaper of the runner account later.
+
+#### 8. Rearrange the Dock
+
+Remove all applications from the Dock except Finder. Then add System Settings and Terminal to the Dock. This reduces the clutter in the Dock and ensures we have the applications we need at hand.
+
+[🏞️ See the dock in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/administrator-dock.png?raw=true)
+
+#### 7. Disable automatic software updates
+
+Navigate to General -> Software Update in the System Settings app to ensure that updates are automatically downloaded but automatically installed.
+
+[🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/software-update-settings.png?raw=true)
+
+#### 9. Remove recent applications from the Dock
+
+Keep the Dock clean by removing recent applications. Follow the steps below to remove recent applications from the Dock.
+
+1. Navigate to the Desktop & Dock pane in the System Settings app.
+2. Disable the "Show recent applications in Dock" setting.
+
+#### 10. Disable sleep
+
+Ensure that the computer does not go to sleep by running the following command in the Terminal app.
+
+```bash
+sudo pmset -b sleep 0; sudo pmset -b disablesleep 1
+```
+
+We also need to ensure that the computer does not sleep when connected over VNC by [following this guide](https://www.linkedin.com/pulse/how-turn-off-screensaver-vnc-sessions-macos-catalina-brian-pemberton/). The necessary steps in the guide are listed below.
+
+Start by finding the UID of the file located at the path `/Library/Preferences/com.apple.PowerManagement.{UID}.plist`. You can do this by autocompleting the path in the terminal.
+
+Then run the following command to disable System Sleep Timer altogether.
+
+```bash
+sudo defaults write /Library/Preferences/com.apple.PowerManagement.{UID}.plist "AC Power" -dict-add "System Sleep Timer" 0
+```
+
+And run the following command to disable Display Sleep Timer altogether.
+
+```bash
+sudo defaults write /Library/Preferences/com.apple.PowerManagement.{UID}.plist "AC Power" -dict-add "Display Sleep Timer" 0
+```
+
+#### 11. Add runner account to sudoers file
+
+Before we start configuring the runner account we will need to add it to the sudoers file as we will install software that requires sudo permissions.
+
+Open the Terminal app and run the following command.
+
+```bash
+sudo visudo
+```
+
+Scroll down until you see the following three lines.
+
+```
+# root and users in group wheel can run anything on any machine as any user
+root            ALL = (ALL) ALL
+%admin          ALL = (ALL) ALL
+```
+
+Edit the lines to look as below.
+
+```
+# root and users in group wheel can run anything on any machine as any user
+root            ALL = (ALL) ALL
+runner          ALL=(ALL:ALL) ALL
+%admin          ALL = (ALL) ALL
+```
