@@ -273,14 +273,7 @@ brew install cirruslabs/cli/tart
 
 #### 9. Install Tartelet
 
-Install Tartelet o the host machine by following the steps below.
-
-1. Download the latest version from [this page](https://github.com/shapehq/tartelet/releases). Make sure to download the ZIP archive which contains a signed version of the app.
-2. Transfer the ZIP archive to the host machine by dragging it onto the VNC window.
-3. Extract the ZIP archive on the host machine.
-4. Create a folder at ~/Applications.
-5. Drag the extracted Tartelet.app folder into ~/Applications.
-6. Trash the ZIP archive.
+Install Tartelet on the host machine by following the steps in the [[Installing Tartelet|Installing Tartelet]] guide.
 
 #### 7. Rearrange the Dock
 
@@ -294,4 +287,4 @@ Keep the Dock clean by removing recent applications. [Refer to "Remove recent ap
 
 ## Next Steps
 
-The host machine is now ready to run Tartelet. Please refer to [Configuring Tartelet](https://github.com/shapehq/tartelet/wiki/Configuring-Tartelet) for more information on setting up Tartelet.
+The host machine is now ready to run Tartelet. Please refer to [[Configuring Tartelet|Configuring Tartelet]] for more information on setting up Tartelet.
