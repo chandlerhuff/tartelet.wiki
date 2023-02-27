@@ -57,7 +57,7 @@ All changes in the following section are made while logged onto the administrato
 
 #### 1. Connect to the Machine using the administrator account
 
-Use Finder to connect to the machine using VNC. Open Finder and select Go -> Connect to Server (⌘K) in the menu bar. Enter `vnc://administartor@{YOUR IP ADDRESS}` in the address field. You will be asked to enter the password of the administrator account.
+Use Finder to connect to the machine using VNC. Open Finder and select Go -> Connect to Server (⌘K) in the menu bar. Enter `vnc://administrator@{YOUR IP ADDRESS}` in the address field. You will be asked to enter the password of the administrator account.
 
 You should now se the screen of the rented machine and it will ask you to login using the administrator account. Enter the password to login.
 
