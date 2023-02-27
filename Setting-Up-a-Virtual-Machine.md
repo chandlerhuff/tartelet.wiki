@@ -253,10 +253,45 @@ Follow the steps below to disable the screen saver.
 
 Enable fast user switching to show the account name in the menu bar. [Refer to "Enable fast user switching" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#6-enable-fast-user-switching)
 
+#### 8. Install Homebrew
+
+Install Homebrew by [following the official instructions](https://brew.sh). The instructions will ask you to run the following command in the Terminal app.
+
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+Make sure to follow the instructions printed in the Terminal app after installing Hoembrew. 
+
+#### 8. Install Tart
+
+Use Homebrew to install Tart by running the following command in the Terminal app.
+
+```bash
+brew install cirruslabs/cli/tart
+```
+
+#### 9. Install Tartelet
+
+Install Tartelet o the host machine by following the steps below.
+
+1. Download the latest version from [this page](https://github.com/shapehq/tartelet/releases). Make sure to download the ZIP archive which contains a signed version of the app.
+2. Transfer the ZIP archive to the host machine by dragging it onto the VNC window.
+3. Extract the ZIP archive on the host machine.
+4. Create a folder at ~/Applications.
+5. Drag the extracted Tartelet.app folder into ~/Applications.
+6. Trash the ZIP archive.
+
 #### 7. Rearrange the Dock
 
 Remove all applications from the Dock except Finder. Then add System Settings, Terminal, and Tartelet to the Dock. This reduces the clutter in the Dock and ensures we have the applications we need at hand.
 
+[🏞️ See the dock in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/runner-dock.png?raw=true)
+
 #### 8. Remove recent applications from the Dock
 
 Keep the Dock clean by removing recent applications. [Refer to "Remove recent applications from the Dock" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#10-remove-recent-applications-from-the-dock)
+
+## Next Steps
+
+The host machine is now ready to run Tartelet. Please refer to [Configuring Tartelet](https://github.com/shapehq/tartelet/wiki/Configuring-Tartelet) for more information on setting up Tartelet.
