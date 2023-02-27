@@ -223,9 +223,9 @@ runner          ALL=(ALL:ALL) ALL
 
 We are done making changes on the administrator account and will not configure the runner account which is responsible for running the Tartelet app.
 
-#### 1. Log on to the runner account
+#### 1. Log into the runner account
 
-Log out of the administrator account and onto the runner account on the host machine.
+Log out of the administrator account and into the runner account on the host machine.
 
 #### 2. Go through macOS' account setup
 
