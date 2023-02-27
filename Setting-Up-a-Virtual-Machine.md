@@ -240,7 +240,7 @@ The first thing you will be presented with after logging into the runner account
 
 #### 3. Change the wallpaper
 
-Change the wallpaper of the runner account. The wallpaper should have been created when setting up the administrator account. [Refer to "Change the wallpaper" step of "Configuring the Administrator Account" for details.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#7-change-the-wallpaper)
+Change the wallpaper of the runner account. The wallpaper should have been created when setting up the administrator account. [Refer to "Change the wallpaper" step of "Configuring the Administrator Account" for details.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#9-change-the-wallpaper)
 
 #### 4. Disable the screen saver
 
