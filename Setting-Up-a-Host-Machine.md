@@ -78,7 +78,7 @@ Change the name of the machine by following the steps below.
 
 Changing the name of the machine makes it easier to identify the machine, for example when connecting to it through VNC.
 
-#### 3. Create a new account named "runner"
+#### 4. Create a new account named "runner"
 
 Create an account named "runner" through the Users & Groups pane in System Settings. It is important that this is a standard account, that is, it should not be an administrator. We will use this account to run the Tartelet application.
 
@@ -95,7 +95,7 @@ The account details are listed below.
 
 We will not configure this account just yet. First we finalize all configuration that needs to be done while logged into the administrator account and then we make the configurations needed on the runner account.
 
-#### 4. Change the avatars
+#### 5. Change the avatars
 
 Change the avatars of both the administrator and the runner accounts. We use the following avatars for the two accounts.
 
@@ -108,7 +108,7 @@ Both avatars can be created using the emojis and colors in the avatar picker.
 
 [🏞️ See the avatars in this image.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/select-account-avatars.png?raw=true)
 
-#### 5. Enable automatically logging in as the runner account
+#### 6. Enable automatically logging in as the runner account
 
 In case the machine is restarted, we want it to automatically log in as the newly created runner account. Follow the steps below to enable that.
 
@@ -116,7 +116,7 @@ In case the machine is restarted, we want it to automatically log in as the newl
 2. Select "runner" for the "Automatically log in as" setting.
 3. Enter the password of the administrator and runner accounts when asked to do so.
 
-#### 6. Enable fast user switching
+#### 7. Enable fast user switching
 
 Enable fast user switching to show the account name in the menu bar. This is another way to easily see which account we are logged into. Follow the steps below to add fast user switching.
 
@@ -124,7 +124,7 @@ Enable fast user switching to show the account name in the menu bar. This is ano
 2. Scroll down to the Fast User Switching settings.
 3. Select "Account Name" for the "Show in Menu Bar" setting.
 
-#### 7. Disable automatic software updates
+#### 8. Disable automatic software updates
 
 Disable automatic software updates by following the steps below.
 
@@ -139,7 +139,7 @@ Disable automatic software updates by following the steps below.
 
 [🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/software-update-settings.png?raw=true)
 
-#### 8. Enable Remote Login for all accounts
+#### 9. Enable Remote Login for all accounts
 
 Ensure Remote Login is enabled for all accounts. This enables us to log into the runner account using SSH. Follow the steps below to enable Remote Login for all accounts.
 
@@ -151,7 +151,7 @@ Ensure Remote Login is enabled for all accounts. This enables us to log into the
 
 [🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/remote-login.png?raw=true)
 
-#### 9. Change the wallpaper
+#### 10. Change the wallpaper
 
 Change the wallpaper of the administrator account. We use the following wallpapers for the accounts.
 
@@ -166,20 +166,20 @@ We use [this Sketch template](https://github.com/shapehq/tartelet/raw/main/wiki/
 
 We will change the wallpaper of the runner account later.
 
-#### 9. Rearrange the Dock
+#### 11. Rearrange the Dock
 
 Remove all applications from the Dock except Finder. Then add System Settings and Terminal to the Dock. This reduces the clutter in the Dock and ensures we have the applications we need at hand.
 
 [🏞️ See the dock in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/administrator-dock.png?raw=true)
 
-#### 10. Remove recent applications from the Dock
+#### 12. Remove recent applications from the Dock
 
 Keep the Dock clean by removing recent applications. Follow the steps below to remove recent applications from the Dock.
 
 1. Navigate to the Desktop & Dock pane in the System Settings app.
 2. Disable the "Show recent applications in Dock" setting.
 
-#### 11. Disable sleep
+#### 13. Disable sleep
 
 Ensure that the computer does not go to sleep by running the following command in the Terminal app.
 
@@ -251,7 +251,7 @@ The first thing you will be presented with after logging into the runner account
 
 #### 3. Change the wallpaper
 
-Change the wallpaper of the runner account. The wallpaper should have been created when setting up the administrator account. [Refer to "Change the wallpaper" step of "Configuring the Administrator Account" for details.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#9-change-the-wallpaper)
+Change the wallpaper of the runner account. The wallpaper should have been created when setting up the administrator account. [Refer to "Change the wallpaper" step of "Configuring the Administrator Account" for details.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#10-change-the-wallpaper)
 
 #### 4. Disable the screen saver
 
@@ -262,7 +262,7 @@ Follow the steps below to disable the screen saver.
 
 #### 6. Enable fast user switching
 
-Enable fast user switching to show the account name in the menu bar. [Refer to "Enable fast user switching" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#6-enable-fast-user-switching)
+Enable fast user switching to show the account name in the menu bar. [Refer to "Enable fast user switching" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#7-enable-fast-user-switching)
 
 #### 8. Install Homebrew
 
@@ -294,7 +294,7 @@ Remove all applications from the Dock except Finder. Then add System Settings, T
 
 #### 8. Remove recent applications from the Dock
 
-Keep the Dock clean by removing recent applications. [Refer to "Remove recent applications from the Dock" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#10-remove-recent-applications-from-the-dock)
+Keep the Dock clean by removing recent applications. [Refer to "Remove recent applications from the Dock" step of "Configuring the Administrator Account" for the steps.](https://github.com/shapehq/tartelet/wiki/Setting-Up-a-Virtual-Machine#11-remove-recent-applications-from-the-dock)
 
 ## Next Steps
 
