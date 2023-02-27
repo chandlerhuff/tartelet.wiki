@@ -1,1 +1,1 @@
-Welcome to the tartelet wiki!
+# Getting Started
