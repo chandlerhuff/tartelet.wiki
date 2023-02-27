@@ -7,7 +7,7 @@ That said, these steps are not stricly needed for configuring Tartelet as your s
 
 We rent our machines from [MacStadium](https://www.macstadium.com).
 
-[🏞️ See an example configuration in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/selecting-a-machine.png?raw=true)
+[🏞️ See an example configuration of the machines we order in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/selecting-a-machine.png?raw=true)
 
 #### 1. Choose the location
 
