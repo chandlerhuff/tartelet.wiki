@@ -70,7 +70,7 @@ To edit the virtual machine, select "Virtual Machine" and then "Edit Virtual Mac
 
 The first time the virtual machine is booted, you must complete setup of macOS. This virtual machine will be used to run your GitHub Actions runner, and as such, you should configure the environment to match your needs.
 
-The table below list the configuration we use at Shape.
+The table below list the configuration we use at [Shape](https://shape.dk).
 
 |Setup Step|Setting|
 |-|-|
