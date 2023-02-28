@@ -16,5 +16,6 @@ Tartelet will automatically register the virtual machine as a runner on a GitHub
 6. Fill out the name of your organization.
 7. Fill out the app ID. This can be found under the GitHub app that you just created.
 8. Select the private key file. The file is stored securely in the keychain of the host machine.
+9. Make sure to delete the transferred private key from the host machine.
 
 ## Creating a Virtual machine
