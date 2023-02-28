@@ -50,3 +50,93 @@ Then make the installed version the default by running the following command. On
 ```bash
 xcodes select 14.2
 ```
+
+#### 5. Install SwiftLint
+
+Install [SwiftLint](https://github.com/realm/SwiftLint) by running the following command.
+
+```bash
+brew install swiftlint
+```
+
+#### 6. Install Ruby using RVM
+
+We use [RVM](https://rvm.io) to manage the Ruby version used by the virtual machine. First we install [GnuPG](https://gnupg.org) as we will need that in a second.
+
+```bash
+brew install gpg
+```
+
+Then we add RVM's GPG keys.
+
+```bash
+gpg2 --keyserver keyserver.ubuntu.com --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
+```
+
+Then we can install RVM by running the following command.
+
+```bash
+curl -sSL https://get.rvm.io | bash -s stable
+```
+
+And finally we can install the latest stable version of Ruby. In this case we install Ruby 3.2.0.
+
+```bash
+rvm install 3.2.0
+```
+
+### 7. Install Node with NVM
+
+We use [NVM](https://github.com/nvm-sh/nvm) to manage the Node version used by the virtual machine. Install NVM by running the following command.
+
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+```
+
+The install the latest stable version of Node. In this case we install Node 18.13.0.
+
+```bash
+nvm install 18.13.0
+```
+
+#### 8. Install fastlane
+
+Most of our projects use [fastlane](https://fastlane.tools) to build the app, manage signing, and more. Install fastlane by running the following command.
+
+```bash
+brew install fastlane
+```
+
+#### 9. Install jq
+
+[jq](https://stedolan.github.io/jq/) is a JSON processor that some of our workflows and actions may use to work with JSON. Install it by running the following command.
+
+```bash
+brew install jq
+```
+
+#### 10. Add GitHub's hostname to ~/.ssh/known_hosts
+
+Make sure GitHub's hostname is added to ~/.ssh/known_hosts by running the following command. This ensures that the machine can clone repositories when running a job.
+
+```bash
+ssh github.com
+```
+
+The select "yes" when asked to confirm.
+
+#### Install the Worldwide Developer Relations - G3 certificate
+
+The Worldwide Developer Relations - G3 certificate is needed by all iOS developers to sign apps. Follow the steps below to install the. certificate.
+
+1. Download the certificate from [https://www.apple.com/certificateauthority/AppleWWDRCAG3.cer](https://www.apple.com/certificateauthority/AppleWWDRCAG3.cer)
+2. In case the certificate was not downloaded directly to the virtual machine, then transfer it to the virtual machine.
+3. Run the following command. Remember to pass the correct path to the certificate.
+
+```bash
+sudo security import ~/Downloads/AppleWWDRCAG3.cer ~/Library/Keychain/login.keychain-db
+```
+
+## Next Steps
+
+That is all! The next step is to start building your iOS apps on your self-hosted runner.
