@@ -125,7 +125,7 @@ ssh github.com
 
 The select "yes" when asked to confirm.
 
-#### Install the Worldwide Developer Relations - G3 certificate
+#### 11. Install the Worldwide Developer Relations - G3 certificate
 
 The Worldwide Developer Relations - G3 certificate is needed by all iOS developers to sign apps. Follow the steps below to install the. certificate.
 
