@@ -131,7 +131,7 @@ The settings should look as in the screenshot below.
 
 <div align="center">
 <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/automatic-updates-disabled.png?raw=true" alt="Software Update settings showing all toggles disabled" width="400" />
-<div>
+</div>
 
 #### 6. Disable Screen Saver and turning off the display
 
@@ -145,7 +145,7 @@ The settings should look as shown in the screenshot below.
 
 <div align="center">
 <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/lock-screen-settings.png?raw=true" alt="Lock Screen settings showing the two settings mentioned being set to Never" width="400" />
-<div>
+</div>
 
 #### 6. Enable passwordless sudo
 
@@ -176,7 +176,7 @@ The screenshots below show where the start.command file is located and how the L
 
 <div align="center">
 <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/select-start-command.png?raw=true" alt="Finder window showing the location of the start.command file" width="400" /> <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/login-items.png?raw=true" alt="The list of Login Items after the start.command has been selected" width="400" />
-<div>
+</div>
 
 #### 6. Shutdown the virtual machine
 
