@@ -1,3 +1,5 @@
+The following section will guide you through installing Tartelet and its dependencies.
+
 ## Install Tart
 
 Make sure that you have [Tart](https://github.com/cirruslabs/tart) installed before installing Tartelet. You can install Tart using Homebrew by running the following command.
