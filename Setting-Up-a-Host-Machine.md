@@ -7,7 +7,7 @@ That said, these steps are not stricly needed for configuring Tartelet as your s
 
 We rent our machines from [MacStadium](https://www.macstadium.com).
 
-[🏞️ See an example configuration of the machines we order in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/selecting-a-machine.png?raw=true)
+[🏞️ See an example configuration of the machines we order in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/selecting-a-machine.png?raw=true)
 
 #### 1. Choose the location
 
@@ -30,7 +30,7 @@ When renting a machine, make sure to choose a machine with an Apple Silicon chip
 
 Make sure to rename the machine so it is distinguishable from other machines. We name our machines after characters in the [Frozen Disney movie](https://disney.fandom.com/wiki/Frozen#Cast).
 
-[🏞️ See an example in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/renaming-the-machine.png?raw=true)
+[🏞️ See an example in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/renaming-the-machine.png?raw=true)
 
 #### 5. Take note of the credentials
 
@@ -61,7 +61,7 @@ Use Finder to connect to the machine using VNC. Open Finder and select Go -> Con
 
 You should now se the screen of the rented machine and it will ask you to login using the administrator account. Enter the password to login.
 
-[🏞️ See the dialog for connecting using VNC in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/connect-using-vnc.png?raw=true)
+[🏞️ See the dialog for connecting using VNC in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/connect-using-vnc.png?raw=true)
 
 #### 2. Change the password of the administrator account
 
@@ -106,7 +106,7 @@ Change the avatars of both the administrator and the runner accounts. We use the
 
 Both avatars can be created using the emojis and colors in the avatar picker.
 
-[🏞️ See the avatars in this image.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/select-account-avatars.png?raw=true)
+[🏞️ See the avatars in this image.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/select-account-avatars.png?raw=true)
 
 #### 6. Enable automatically logging in as the runner account
 
@@ -137,7 +137,7 @@ Disable automatic software updates by following the steps below.
 7. Verify that "Install application updates from the App Store" is disabled.
 8. Verify that "Install Security Responses and system files" is enabled.
 
-[🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/software-update-settings.png?raw=true)
+[🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/software-update-settings.png?raw=true)
 
 #### 9. Enable Remote Login for all accounts
 
@@ -149,7 +149,7 @@ Ensure Remote Login is enabled for all accounts. This enables us to log into the
 4. Select the info icon next to Remote Login.
 5. Select "All users" for the "Allow access for" setting.
 
-[🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/remote-login.png?raw=true)
+[🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/remote-login.png?raw=true)
 
 #### 10. Change the wallpaper
 
@@ -162,7 +162,7 @@ Change the wallpaper of the administrator account. We use the following wallpape
 
 Writing the name of the machine on the wallpaper and the account name on the wallpaper makes it easy to identify a VNC session when multiple are active at the same time and reduces errors when managing multiple machines.
 
-We use [this Sketch template](https://github.com/shapehq/tartelet/raw/main/wiki/setting-up-a-virtual-machine/host-machine-wallpapers.sketch) to create the wallpapers for both accounts. Once a wallpaper is created, it can be exported and dragged onto the VNC session to transfer it to the host machine. Then right-click the image to set it as wallpaper.
+We use [this Sketch template](https://github.com/shapehq/tartelet/raw/main/wiki/setting-up-a-host-machine/host-machine-wallpapers.sketch) to create the wallpapers for both accounts. Once a wallpaper is created, it can be exported and dragged onto the VNC session to transfer it to the host machine. Then right-click the image to set it as wallpaper.
 
 We will change the wallpaper of the runner account later.
 
@@ -170,7 +170,7 @@ We will change the wallpaper of the runner account later.
 
 Remove all applications from the Dock except Finder. Then add System Settings and Terminal to the Dock. This reduces the clutter in the Dock and ensures we have the applications we need at hand.
 
-[🏞️ See the dock in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/administrator-dock.png?raw=true)
+[🏞️ See the dock in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/administrator-dock.png?raw=true)
 
 #### 12. Remove recent applications from the Dock
 
@@ -290,7 +290,7 @@ Install Tartelet on the host machine by following the steps in the [[Installing 
 
 Remove all applications from the Dock except Finder. Then add System Settings, Terminal, and Tartelet to the Dock. This reduces the clutter in the Dock and ensures we have the applications we need at hand.
 
-[🏞️ See the dock in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-virtual-machine/runner-dock.png?raw=true)
+[🏞️ See the dock in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/runner-dock.png?raw=true)
 
 #### 8. Remove recent applications from the Dock
 
