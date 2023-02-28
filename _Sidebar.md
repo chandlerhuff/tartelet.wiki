@@ -1,6 +1,6 @@
 ## [[🏠 Home|Home]]
 
-- [Terminology](https://github.com/shapehq/tartelet/wiki/Home/_edit#%EF%B8%8F-terminology)
+- [Terminology](https://github.com/shapehq/tartelet/wiki#%EF%B8%8F-terminology)
 
 ## 🚀 Getting Started
 
