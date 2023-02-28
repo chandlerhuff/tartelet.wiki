@@ -6,7 +6,7 @@
 
 - [[Installing Tartelet|Installing Tartelet]]
 - [[Configuring Tartelet|Configuring Tartelet]]
-- [[Starting the Fleet of Virtual Machines|Starting the Fleet of Virtual Machines]]
+- [[Starting the Virtual Machines|Starting the Virtual Machines]]
 
 ## ⚡️ Advanced
 
