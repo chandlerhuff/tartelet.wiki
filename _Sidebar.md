@@ -1,3 +1,5 @@
+## [[🏠 Home|Home]]
+
 ## 🚀 Getting Started
 
 - [[Installing Tartelet|Installing Tartelet]]
