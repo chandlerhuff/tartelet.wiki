@@ -108,7 +108,7 @@ Change the avatars of both the administrator and the runner accounts. We use the
 |Account|Avatar|
 |-|-|
 |administrator|👑 Crown emoji on a red background|
-|runner|🤖 Robot emoji on a red background|
+|runner|🤖 Robot emoji on a blue background|
 
 Both avatars can be created using the emojis and colors in the avatar picker.
 
