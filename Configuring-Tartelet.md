@@ -36,12 +36,16 @@ This section guides you through creating and configuring a virtual machine using
 
 #### 1. Create a virtual machine
 
-Uses the `tart` CLI's `create` command to create a virtual machine. When creating a virtual machine, you must specify the name of the virtual machine to create and a link to the IPSW file containing the operating system to install on the virtual machine. You do this by passing the link using the `--from-ipsw` flag. You can find links to IPSW files on [ipsw.me](https://ipsw.me). 
+Uses the `tart` CLI's `create` command to create a virtual machine. When creating a virtual machine, you should specify the following:
 
-For example, run the following command to create a virtual machine named `runner` with macOS 13.2.1.
+- The name of the virtual machine.
+- The size of the disk associated with the virtual machine using the `--disk-size` flag. Make sure this is big enough for the software you want to install.
+- The IPSW containing the operating system to install on the virtual machine using the `--ipsw-file` flag. You can find links to IPSW files on [ipsw.me](https://ipsw.me). 
+
+For example, run the following command to create a virtual machine named `runner` with macOS 13.2.1 and a disk of 80 GB.
 
 ```bash
-tart create runner --from-ipsw=https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-48346/EFF99C1E-C408-4E7A-A448-12E1468AF06C/UniversalMac_13.2.1_22D68_Restore.ipsw
+tart create runner --disk-size=80 --from-ipsw=https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-48346/EFF99C1E-C408-4E7A-A448-12E1468AF06C/UniversalMac_13.2.1_22D68_Restore.ipsw
 ```
 
 This will take a couple of minutes since IPSW files are around 12.5 GB and that needs to be downloaded.
