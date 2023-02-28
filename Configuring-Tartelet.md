@@ -18,4 +18,20 @@ Tartelet will automatically register the virtual machine as a runner on a GitHub
 8. Select the private key file. The file is stored securely in the keychain of the host machine.
 9. Make sure to delete the transferred private key from the host machine.
 
-## Creating a Virtual machine
+When everything is configured correctly, the settings should look similar to the screenshot below.
+
+<div align="center">
+<img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/github-settings.png?raw=true" alt="Screenshot of the GitHub settings with all details filled out" width="350" />
+</div>
+
+## Creating a Virtual Machine
+
+Tartelet builds upon [Tart](https://github.com/cirruslabs/tart) which it uses to manage the ephemeral virtual machines, that is, Tartelet uses Tart to clone, run, and delete virtual machines.
+
+This section guides you through creating and configuring a virtual machine using Tart and configuring Tartelet to use that virtual machine for the GitHub Actions runners.
+
+> **ℹ️ Note**
+> 
+> If you are configuring another host machine and have previously created a virtual machine, you can transfer that virtual machine to your new host machine. Please refer to the [[Copying a Virtual Machine|Copying a Virtual Machine]] article for the details on reusing an existing virtual machine on the host machine.
+
+
