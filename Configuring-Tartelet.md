@@ -56,6 +56,34 @@ tart run runner
 
 #### 3. Complete the macOS setup
 
-You must complete setup of macOS in your virtual machine. 
+You must complete setup of macOS in your virtual machine. This virtual machine will be used to run your GitHub Actions runner, and as such, you should configure the environment to match your needs. The table below list the configuration we use at Shape.
 
-English
+|Setup Step|Setting|
+|-|-|
+|Language|English|
+|Country or Region|Denmark|
+|Written and Spoken Languages|Left with the recommended settings|
+|Accessibility|No settings chosen|
+|Migration Assistant|No migration performed|
+|Sign in with your Apple ID|Skipped|
+
+When asked to create an account on the computer, we recommend creating the account with the following information. The account name is carefully chosen to match the account name used on GitHub's runners in case any third-party actions rely on this.
+
+|Field|Value|
+|-|-|
+|Full name|`runner`|
+|Account name|`runner`. Matches the account name used on GitHub's runners.|
+|Password|`runner`. The ephemeral virtual machines do not require a secure password.|
+|Hint|None|
+
+In the following steps we use the settings below at Shape.
+
+|Setup Step|Setting|
+|-|-|
+|Location Services|Skip to leave disabled|
+|Time Zone|Copenhagen - Denmark|
+|Analytics|Disable sharing analytics with Apple|
+|Screen Time|Do not set up|
+|Siri|Do not enable Siri|
+|Look|Light|
+
