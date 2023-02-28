@@ -6,8 +6,10 @@
 
 - [[Installing Tartelet|Installing Tartelet]]
 - [[Configuring Tartelet|Configuring Tartelet]]
+- [[Running a Fleet of Virtual Machines|Running a Fleet of Virtual Machines]]
 
 ## ⚡️ Advanced
 
+- [[Configuring the Virtual Machine to Build iOS Apps|Configuring the Virtual Machine to Build iOS Apps]]
 - [[Copying a Virtual Machine|Copying a Virtual Machine]]
 - [[Setting up a Host Machine|Setting up a Host Machine]]
