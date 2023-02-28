@@ -190,4 +190,4 @@ The virtual machine is now configured to start a GitHub Actions runner and we ca
 
 Tartelet is now ready to manage a fleet of ephemeral virtual machines. If you are planning to use the runners to run build iOS apps, you may have a look at the [[Configuring the Virtual Machine to Build iOS Apps|Configuring the Virtual Machine to Build iOS Apps]] article which describes the software we have installed on the machine at Shape and configurations we have made to build our iOS apps.
 
-Otherwise you should have a look at the [[Starting the Fleet of Virtual Machines|Starting the Fleet of Virtual Machines]] article to start the virtual machines.
+Otherwise you should have a look at the [[Starting the Virtual Machines|Starting the Virtual Machines]] article to start the virtual machines.
