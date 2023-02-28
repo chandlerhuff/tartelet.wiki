@@ -46,17 +46,31 @@ tart create runner --from-ipsw=https://updates.cdn-apple.com/2023WinterFCS/fullr
 
 This will take a couple of minutes since IPSW files are around 12.5 GB and that needs to be downloaded.
 
-#### 2. Run the virtual machine
+#### 2. Select the virtual machine in Tartelet
 
-Use the `tart` CLI's `run` command to run the virtual machine. When running the virtual machine you must specify the name of the virtual machine.
+Follow the steps below to configure Tartelet to use the newly created virtual machine.
 
-```bash
-tart run runner
-```
+1. Launch Tartelet.
+2. Open the settings and select the Virtual Machine pane.
+3. Select your newly created virtual machine in the dropdown.
 
-#### 3. Complete the macOS setup
+You may also select the number of virtual machines you want Tartelet to run. By default Tartelet will run a single virtual machine, meaning that your host machine can only facilitate one GitHub Actions job at a time. You can increase this to two virtual machines to handle two jobs in parallel.
 
-You must complete setup of macOS in your virtual machine. This virtual machine will be used to run your GitHub Actions runner, and as such, you should configure the environment to match your needs. The table below list the configuration we use at Shape.
+> **ℹ️ Note**
+>
+> In theory Tartelet could handle any number of virtual machines but Apple's Virtualization framework limits developers to run at maximum virtual machines at once.
+
+#### 3. Edit the virtual machine
+
+_Editing a virtual machine_ means booting virtual machine selected in Tartelet's settings and making changes to it, such as installing new software on the machine. We will edit the virtual machine to prepare it to run a GitHub Actions runner.
+
+To edit the virtual machine, select "Virtual Machine" and then "Edit Virtual Machine" in Tartelet's menu bar. The following steps will guide you through editing the virtual machine.
+
+#### 4. Complete the macOS setup
+
+The first time the virtual machine is booted, you must complete setup of macOS. This virtual machine will be used to run your GitHub Actions runner, and as such, you should configure the environment to match your needs.
+
+The table below list the configuration we use at Shape.
 
 |Setup Step|Setting|
 |-|-|
@@ -76,6 +90,15 @@ When asked to create an account on the computer, we recommend creating the accou
 |Password|`runner`. The ephemeral virtual machines do not require a secure password.|
 |Hint|None|
 
+> **ℹ️ Note**
+>
+> If you have followed the [[Setting Up a Host Machine|Setting Up a Host Machine]] article you will realize that we are now juggling two accounts named runner:
+>
+> - The account that has Tartelet installed on the host machine.
+> - The account on the virtual machine.
+>
+> This can be confusing at first but we have found these account names to make sense for us at Shape.
+
 In the following steps we use the settings below at Shape.
 
 |Setup Step|Setting|
@@ -86,4 +109,35 @@ In the following steps we use the settings below at Shape.
 |Screen Time|Do not set up|
 |Siri|Do not enable Siri|
 |Look|Light|
+
+#### 4. Enable automatically logging in
+
+It is key that the runner used is automatically logged in when booting the virtual machine. Otherwise the ephemeral virtual machines would not be able to start the GitHub Actions runner. Follow the steps below to enable automatically logging in.
+
+1. Navigate to the "Users & Groups" pane in the System Settings app.
+2. Select the runner account next to the "Automatically log in as" setting.
+3. Enter the passwords when prompted to.
+
+#### 5. Configure the GitHub Actions runner to start on boot
+
+Next up we will configure the virtual machine to automatically start the GitHub Actions runner when the virtual machine has booted. Tartelet bundles a `start.command` script that downloads the GitHub Actions runner and configures it with the GitHub credentials provided in the [Adding the GitHub Credentials](https://github.com/shapehq/tartelet/wiki/Configuring-Tartelet#adding-the-github-credentials) section of this article. In order for this script to be run on startup, we add it as a Login Item on the virtual machine.
+
+1. Select the General pane in the System Settings app.
+2. Select Login Items.
+3. Select the plus to add a Login Item.
+4. Navigate to the file on the disk. It is stored in My Shared Files/Resources/start.command. The My Shared Files drive should be located on the left-hand side of the Finder window.
+
+> **💡 Tip**
+>
+> My Shared Files is a virtual drive that is mounted on the virtual machine. Tartelet adds the start.command file to this drive when creating the runner.
+>
+> You can provide your own resources to the runner through this drive by selecting "Virtual Machine" and then "Open Resources" in Tartelet's menu bar.
+
+The screenshots below show where the start.command file is located and how the Login Items should look when they are properly configured.
+
+<div align="center">
+<img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/select-start-command.png?raw=true" alt="Finder window showing the location of the start.command file" width="450" /> <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/login-items.png?raw=true" alt="The list of Login Items after the start.command has been selected" width="450" />
+<div>
+
+
 
