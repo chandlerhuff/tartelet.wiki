@@ -85,7 +85,7 @@ And finally we can install the latest stable version of Ruby. In this case we in
 rvm install 3.2.0
 ```
 
-### 7. Install Node with NVM
+#### 7. Install Node with NVM
 
 We use [NVM](https://github.com/nvm-sh/nvm) to manage the Node version used by the virtual machine. Install NVM by running the following command.
 
