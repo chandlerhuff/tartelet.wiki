@@ -8,7 +8,7 @@ Tartelet will automatically register the virtual machine as a runner on a GitHub
 > 
 > If you have already created a GitHub App and you are setting up another host machine, you can reuse the credentials from the existing GitHub App. The credentials do not need to be different for each host machine.
 
-1. Create a GitHub App on your organization. This can be done by under "Developer settings" in your organization's settings.
+1. Create a GitHub App on your organization. This can be done by under "Developer settings" in your organization's settings or by following this link: [https://github.com/organizations/{YOUR_ORGANIZATION_NAME}/settings/apps](https://github.com/organizations/{YOUR_ORGANIZATION_NAME}/settings/apps). Remember to change the link to include the name of your organization.
 2. When creating the GitHub App, make sure to give it read/write permissions to the self-hosted runners and to disable the webhook.
 3. Select "Generate a private key". Tartelet will use this to send authorized requests to the API. The generated key should automatically be downloaded.
 4. Transfer the generated private key to your host machine. If you are using VNC, the private key can be dragged on top of the VNC window to transfer it.
