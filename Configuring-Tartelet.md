@@ -136,7 +136,7 @@ Next up we will configure the virtual machine to automatically start the GitHub 
 The screenshots below show where the start.command file is located and how the Login Items should look when they are properly configured.
 
 <div align="center">
-<img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/select-start-command.png?raw=true" alt="Finder window showing the location of the start.command file" width="450" /> <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/login-items.png?raw=true" alt="The list of Login Items after the start.command has been selected" width="450" />
+<img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/select-start-command.png?raw=true" alt="Finder window showing the location of the start.command file" width="400" /> <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/login-items.png?raw=true" alt="The list of Login Items after the start.command has been selected" width="400" />
 <div>
 
 
