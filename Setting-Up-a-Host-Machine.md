@@ -7,7 +7,9 @@ That said, these steps are not stricly needed for configuring Tartelet as your s
 
 We rent our machines from [MacStadium](https://www.macstadium.com).
 
-[🏞️ See an example configuration of the machines we order in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/selecting-a-machine.png?raw=true)
+<div align="center">
+<a href="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/selecting-a-machine.png?raw=true" target="_blank"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/selecting-a-machine.png?raw=true" alt="Example configuration of a machine" width="400" /></a>
+</div>
 
 #### 1. Choose the location
 
@@ -30,7 +32,9 @@ When renting a machine, make sure to choose a machine with an Apple Silicon chip
 
 Make sure to rename the machine so it is distinguishable from other machines. We name our machines after characters in the [Frozen Disney movie](https://disney.fandom.com/wiki/Frozen#Cast).
 
-[🏞️ See an example in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/renaming-the-machine.png?raw=true)
+<div align="center">
+<a href="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/renaming-the-machine.png?raw=true" target="_blank"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/renaming-the-machine.png?raw=true" alt="MacStadium's dialog for renaming a machine" width="400" /></a>
+</div>
 
 #### 5. Take note of the credentials
 
@@ -61,7 +65,9 @@ Use Finder to connect to the machine using VNC. Open Finder and select Go -> Con
 
 You should now se the screen of the rented machine and it will ask you to login using the administrator account. Enter the password to login.
 
-[🏞️ See the dialog for connecting using VNC in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/connect-using-vnc.png?raw=true)
+<div align="center">
+<img src="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/connect-using-vnc.png?raw=true" alt="Dialog for connecting using VNC" width="400" />
+</div>
 
 #### 2. Change the password of the administrator account
 
@@ -106,7 +112,9 @@ Change the avatars of both the administrator and the runner accounts. We use the
 
 Both avatars can be created using the emojis and colors in the avatar picker.
 
-[🏞️ See the avatars in this image.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/select-account-avatars.png?raw=true)
+<div align="center">
+<a href="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/select-account-avatars.png?raw=truee" target="_blank"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/select-account-avatars.png?raw=true" alt="Avatars used by the administrator and runner accounts" width="600" /></a>
+</div>
 
 #### 6. Enable automatically logging in as the runner account
 
@@ -137,7 +145,9 @@ Disable automatic software updates by following the steps below.
 7. Verify that "Install application updates from the App Store" is disabled.
 8. Verify that "Install Security Responses and system files" is enabled.
 
-[🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/software-update-settings.png?raw=true)
+<div align="center">
+<a href="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/software-update-settings.png?raw=true" target="_blank"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/software-update-settings.png?raw=true" alt="Screenshot of the recommended settings" width="600" /></a>
+</div>
 
 #### 9. Enable Remote Login for all accounts
 
@@ -149,7 +159,10 @@ Ensure Remote Login is enabled for all accounts. This enables us to log into the
 4. Select the info icon next to Remote Login.
 5. Select "All users" for the "Allow access for" setting.
 
-[🏞️ See a screenshot of the recommended settings in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/remote-login.png?raw=true)
+<div align="center">
+<a href="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/remote-login.png?raw=true" target="_blank"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/remote-login.png?raw=true" alt="Screenshot of the recommended settings" width="400" /></a>
+</div>
+
 
 #### 10. Change the wallpaper
 
@@ -170,7 +183,10 @@ We will change the wallpaper of the runner account later.
 
 Remove all applications from the Dock except Finder. Then add System Settings and Terminal to the Dock. This reduces the clutter in the Dock and ensures we have the applications we need at hand.
 
-[🏞️ See the dock in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/administrator-dock.png?raw=true)
+<div align="center">
+<a href="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/administrator-dock.png?raw=true" target="_blank"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/administrator-dock.png?raw=true" alt="The dock of the administrator account" width="400" /></a>
+</div>
+
 
 #### 12. Remove recent applications from the Dock
 
@@ -290,7 +306,9 @@ Install Tartelet on the host machine by following the steps in the [[Installing 
 
 Remove all applications from the Dock except Finder. Then add System Settings, Terminal, and Tartelet to the Dock. This reduces the clutter in the Dock and ensures we have the applications we need at hand.
 
-[🏞️ See the dock in this screenshot.](https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/runner-dock.png?raw=true)
+<div align="center">
+<a href="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/runner-dock.png?raw=true" target="_blank"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/runner-dock.png?raw=true" alt="The dock of the runner account" width="400" /></a>
+</div>
 
 #### 8. Remove recent applications from the Dock
 
