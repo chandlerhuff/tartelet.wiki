@@ -8,8 +8,6 @@ Tartelet will automatically register the virtual machine as a runner on a GitHub
 > 
 > If you have already created a GitHub App and you are setting up another host machine, you can reuse the credentials from the existing GitHub App. The credentials do not need to be different for each host machine.
 
-
-
 1. Create a GitHub App on your organization. This can be done by under "Developer settings" in your organization's settings or by following this link: [https://github.com/organizations/{YOUR_ORGANIZATION_NAME}/settings/apps](https://github.com/organizations/{YOUR_ORGANIZATION_NAME}/settings/apps). Remember to change the link to include the name of your organization.
 2. When creating the GitHub App, make sure to give it read/write permissions to the self-hosted runners and to disable the webhook.
 3. Select "Generate a private key". Tartelet will use this to send authorized requests to the API. The generated key should automatically be downloaded.
@@ -30,7 +28,7 @@ When everything is configured correctly, the settings should look similar to the
 
 Tartelet builds upon [Tart](https://github.com/cirruslabs/tart) which it uses to manage the ephemeral virtual machines, that is, Tartelet uses Tart to clone, run, and delete virtual machines.
 
-This section guides you through creating and configuring a virtual machine using Tart and configuring Tartelet to use that virtual machine for the GitHub Actions runners.
+This section guides you through creating and configuring a virtual machine using Tart and configuring Tartelet to use that virtual machine for the GitHub Actions runners. All steps should be performed on your host machine.
 
 > **ℹ️ Note**
 > 
@@ -46,4 +44,18 @@ For example, run the following command to create a virtual machine named `runner
 tart create runner --from-ipsw=https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-48346/EFF99C1E-C408-4E7A-A448-12E1468AF06C/UniversalMac_13.2.1_22D68_Restore.ipsw
 ```
 
-This will take a while since IPSW files are around 12.5 GB and that needs to be downloaded.
+This will take a couple of minutes since IPSW files are around 12.5 GB and that needs to be downloaded.
+
+#### 2. Run the virtual machine
+
+Use the `tart` CLI's `run` command to run the virtual machine. When running the virtual machine you must specify the name of the virtual machine.
+
+```bash
+tart run runner
+```
+
+#### 3. Complete the macOS setup
+
+You must complete setup of macOS in your virtual machine. 
+
+English
