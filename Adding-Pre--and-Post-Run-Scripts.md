@@ -7,7 +7,7 @@ The pre- and post-run scripts are run by the GitHub Actions runner but in order 
 The first thing you should do is to ensure that the virtual machines are not running by selecting Tartelet's menu bar item and then selecting "Stop".
 
 <div align="center">
-<img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/stop-virtual-machines.png?raw=true" alt="Screenshot of the menu presented by selecting Tartelet's menu bar item with the Stop menu item highlighted." width="350" />
+<img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/stop-virtual-machines.png?raw=true" alt="Screenshot of the menu presented by selecting Tartelet's menu bar item with the Stop menu item highlighted." width="450" />
 </div>
 
 #### 2. Open the resources folder
@@ -17,7 +17,7 @@ Select Tartelet's menu bar item again and then select "Open Resources". This wil
 The folder is located at `~/Library/Application Support/dk.shape.Tartelet/Virtual Machine Resources` but may not exist if you have not run the virtual machines yet. Opening the folder through the "Open Resources" menu bar item ensures that it exists.
 
 <div align="center">
-<img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/open-resources.png?raw=true" alt="Screenshot of the menu presented by selecting Tartelet's menu bar item with the Open Resources menu item highlighted." width="350" /> <img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/resources-without-scripts.png?raw=true" alt="Screenshot of the Finder window presented after selecting Open Resources." width="350" />
+<img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/open-resources.png?raw=true" alt="Screenshot of the menu presented by selecting Tartelet's menu bar item with the Open Resources menu item highlighted." width="450" /> <img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/resources-without-scripts.png?raw=true" alt="Screenshot of the Finder window presented after selecting Open Resources." width="450" />
 </div>
 
 #### 3. Create your pre- and/or post-run scripts in the folder
@@ -44,7 +44,7 @@ echo "🏁 The job has ended."
 ```
 
 <div align="center">
-<img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/resources-with-scripts.png?raw=true" alt="Screenshot of the folder containing the two scripts." width="350" />
+<img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/resources-with-scripts.png?raw=true" alt="Screenshot of the folder containing the two scripts." width="450" />
 </div>
 
 #### 4. Test that it works
@@ -52,5 +52,5 @@ echo "🏁 The job has ended."
 You can now start the virtual machines again and verify that your pre- and/or post-run scripts work by starting a GitHub Actions job on your runners. You can see the output of the scripts in the "Set up runner" and "Complete runner" phases in the workflow's log on github.com
 
 <div align="center">
-<img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/example-run.png?raw=true" alt="Screenshot of a workflow's run showing the messages echoed by our pre-run.sh and post-run.sh example scripts that were created earlier." width="350" />
+<img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/example-run.png?raw=true" alt="Screenshot of a workflow's run showing the messages echoed by our pre-run.sh and post-run.sh example scripts that were created earlier." width="450" />
 </div>
