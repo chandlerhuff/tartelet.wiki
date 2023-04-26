@@ -17,6 +17,8 @@ Run the following command to install Homebrew.
 
 Remember to follow the steps printed by Homebrew after the installation to finalize the setup.
 
+##### Disable automatic updates
+
 By default Homebrew will automatically update packages when installing another package using `brew install`. We want to disable this for two reasons:
 
 1. It means that our workflows are not always running with the same versions of the installed software.
@@ -26,6 +28,16 @@ Follow the steps below to prevent Homebrew from automatically update installed p
 
 1. Open the file at `~/.zshrc`.
 2. Add a line to the file with the content `export HOMEBREW_NO_AUTO_UPDATE=1`.
+3. Save the file.
+
+##### Disable automatic cleanup
+
+We also want to make sure that Homebrew does not automatically cleanup the installed packages. We disable this as it increases the duration of our workflows.
+
+Follow the steps below to prevent Homebrew from automatically cleaning up packages.
+
+1. Open the file at `~/.zshrc`.
+2. Add a line to the file with the content `export HOMEBREW_NO_INSTALL_CLEANUP=1`.
 3. Save the file.
 
 #### 2. Install xcodes
