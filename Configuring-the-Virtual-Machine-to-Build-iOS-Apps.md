@@ -17,6 +17,17 @@ Run the following command to install Homebrew.
 
 Remember to follow the steps printed by Homebrew after the installation to finalize the setup.
 
+By default Homebrew will automatically update packages when installing another package using `brew install`. We want to disable this for two reasons:
+
+1. It means that our workflows are not always running with the same versions of the installed software.
+2. It increases the duration of our workflows.
+
+Follow the steps below to prevent Homebrew from automatically update installed packages.
+
+1. Open the file at `~/.zshrc`.
+2. Add a line to the file with the content `export HOMEBREW_NO_AUTO_UPDATE=1`.
+3. Save the file.
+
 #### 2. Install xcodes
 
 We use [xcodes](https://github.com/RobotsAndPencils/xcodes) to install new versions of Xcodes on the virtual machine. Install xcodes by running the following command.
