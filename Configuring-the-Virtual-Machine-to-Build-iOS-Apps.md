@@ -42,10 +42,10 @@ Follow the steps below to prevent Homebrew from automatically cleaning up packag
 
 #### 2. Install xcodes
 
-We use [xcodes](https://github.com/RobotsAndPencils/xcodes) to install new versions of Xcodes on the virtual machine. Install xcodes by running the following command.
+We use [xcodes](https://github.com/XcodesOrg/xcodes) to install new versions of Xcodes on the virtual machine. Install xcodes by running the following command.
 
 ```bash
-brew install robotsandpencils/made/xcodes
+brew install xcodesorg/made/xcodes
 ```
 
 #### 3. Install aria2
