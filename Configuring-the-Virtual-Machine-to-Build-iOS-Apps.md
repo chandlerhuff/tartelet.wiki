@@ -76,13 +76,21 @@ xcodes select 14.2
 
 #### 5. Install SwiftLint
 
+Install [xcbeautify](https://github.com/tuist/xcbeautify) by running the following command.
+
+```bash
+brew install xcbeautify
+```
+
+#### 6. Install SwiftLint
+
 Install [SwiftLint](https://github.com/realm/SwiftLint) by running the following command.
 
 ```bash
 brew install swiftlint
 ```
 
-#### 6. Install Ruby using RVM
+#### 7. Install Ruby using RVM
 
 We use [RVM](https://rvm.io) to manage the Ruby version used by the virtual machine. First we install [GnuPG](https://gnupg.org) as we will need that in a second.
 
@@ -108,7 +116,7 @@ And finally we can install the latest stable version of Ruby. In this case we in
 rvm install 3.2.0
 ```
 
-#### 7. Install Node with NVM
+#### 8. Install Node with NVM
 
 We use [NVM](https://github.com/nvm-sh/nvm) to manage the Node version used by the virtual machine. Install NVM by running the following command.
 
@@ -122,7 +130,7 @@ The install the latest stable version of Node. In this case we install Node 18.1
 nvm install 18.13.0
 ```
 
-#### 8. Install fastlane
+#### 9. Install fastlane
 
 Most of our projects use [fastlane](https://fastlane.tools) to build the app, manage signing, and more. Install fastlane by running the following command.
 
@@ -130,7 +138,7 @@ Most of our projects use [fastlane](https://fastlane.tools) to build the app, ma
 brew install fastlane
 ```
 
-#### 9. Install jq
+#### 10. Install jq
 
 [jq](https://stedolan.github.io/jq/) is a JSON processor that some of our workflows and actions may use to work with JSON. Install it by running the following command.
 
@@ -138,7 +146,7 @@ brew install fastlane
 brew install jq
 ```
 
-#### 10. Add GitHub's hostname to ~/.ssh/known_hosts
+#### 11. Add GitHub's hostname to ~/.ssh/known_hosts
 
 Make sure GitHub's hostname is added to ~/.ssh/known_hosts by running the following command. This ensures that the machine can clone repositories when running a job.
 
@@ -148,7 +156,7 @@ ssh github.com
 
 The select "yes" when asked to confirm.
 
-#### 11. Install the Worldwide Developer Relations - G3 certificate
+#### 12. Install the Worldwide Developer Relations - G3 certificate
 
 The Worldwide Developer Relations - G3 certificate is needed by all iOS developers to sign apps. Follow the steps below to install the. certificate.
 
