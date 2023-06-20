@@ -146,7 +146,15 @@ brew install fastlane
 brew install jq
 ```
 
-#### 11. Add GitHub's hostname to ~/.ssh/known_hosts
+#### 11. Install Git Large File Storage
+
+[git-lfs](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage/) is used to store large files in Git. Install it by running the following command.
+
+```bash
+brew install git-lfs
+```
+
+#### 12. Add GitHub's hostname to ~/.ssh/known_hosts
 
 Make sure GitHub's hostname is added to ~/.ssh/known_hosts by running the following command. This ensures that the machine can clone repositories when running a job.
 
@@ -156,7 +164,7 @@ ssh github.com
 
 The select "yes" when asked to confirm.
 
-#### 12. Install the Worldwide Developer Relations - G3 certificate
+#### 13. Install the Worldwide Developer Relations - G3 certificate
 
 The Worldwide Developer Relations - G3 certificate is needed by all iOS developers to sign apps. Follow the steps below to install the. certificate.
 
