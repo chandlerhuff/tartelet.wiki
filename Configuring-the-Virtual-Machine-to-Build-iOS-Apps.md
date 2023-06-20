@@ -154,7 +154,15 @@ brew install jq
 brew install git-lfs
 ```
 
-#### 12. Add GitHub's hostname to ~/.ssh/known_hosts
+#### 12. Install ImageMagick
+
+[ImageMagick](https://imagemagick.org) is used to edit images. Install it by running the following command.
+
+```bash
+brew install imagemagick
+```
+
+#### 13. Add GitHub's hostname to ~/.ssh/known_hosts
 
 Make sure GitHub's hostname is added to ~/.ssh/known_hosts by running the following command. This ensures that the machine can clone repositories when running a job.
 
@@ -164,7 +172,7 @@ ssh github.com
 
 The select "yes" when asked to confirm.
 
-#### 13. Install the Worldwide Developer Relations - G3 certificate
+#### 14. Install the Worldwide Developer Relations - G3 certificate
 
 The Worldwide Developer Relations - G3 certificate is needed by all iOS developers to sign apps. Follow the steps below to install the. certificate.
 
