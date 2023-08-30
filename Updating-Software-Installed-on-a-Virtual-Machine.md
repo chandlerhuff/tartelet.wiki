@@ -12,6 +12,8 @@ Assuming we have the three host machines HM1, HM2, and HM3, we can update the in
 6. Start the runners on HM1 and HM2 by selecting "Start" in Tartelet. The virtual machines on HM1 and HM2 have now been updated and are running again.
 7. Perform the same steps for HM3.
 
+The sections below contain detailed instructions on updating specific software.
+
 ## Updating Software Installed with Homebrew
 
 Any software installed with Homebrew can be updated by editing a virtual machine and running the following two commands.
