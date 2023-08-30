@@ -6,7 +6,7 @@ Let us assume that we have the host machines A and B and that we have made chang
 
 > **ℹ️ Note**
 >
-> This article will refer to the machines using "a" and "b" rather than their IP addresses to make commands easier to read. You can refer to the articles like this by setting up aliases in your /etc/hosts file or you can reference the host machines using their IP addresses.
+> This article will refer to the machines using "a" and "b" rather than their IP addresses to make commands easier to read. You can refer to the runners like this by setting up aliases in your /etc/hosts file or you can reference the host machines using their IP addresses.
 
 We start by connecting to host machine A using SSH.
 
