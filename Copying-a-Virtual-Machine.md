@@ -38,7 +38,7 @@ We will now connect to host machine B using VNC. We use VNC instead of SSH as we
 
 The following sections describe two ways of importing the image on host machine B:
 
-- The simple flow: The flow is straightforward but requires stopping the virtual machines leading to downtime.
+- [The simple flow](https://github.com/shapehq/tartelet/wiki/Copying-a-Virtual-Machine#simple-flow-for-importing-the-virtual-machine): The flow is straightforward but requires stopping the virtual machines leading to downtime.
 - The advanced flow: The flow is more elaborate but can be performed without stopping the virtual machines meaning there is no downtime.
 
 ## Simple Flow for Importing the Virtual Machine
