@@ -36,6 +36,15 @@ rm ~/Desktop/ci.aar
 
 We will now connect to host machine B using VNC. We use VNC instead of SSH as we will need to interact with the Tartelet app which does not have a command line tool.
 
+The following sections describe two ways of importing the image on host machine B:
+
+- The simple flow: The flow is straightforward but requires stopping the virtual machines leading to downtime.
+- The advanced flow: The flow is more elaborate but can be performed without stopping the virtual machines meaning there is no downtime.
+
+## Simple Flow for Importing the Virtual Machine
+
+The following presents the simplest possible flow for importing the virtual machine that was copied from host machine A to host machine B, however, this flow requires stopping the virtual machines and as such causing some down time.
+
 The first thing you should notice is that there is file named ci.aar on the desktop of host machine B.
 
 Stop the virtual machines [as described here](https://github.com/shapehq/tartelet/wiki/Starting-the-Virtual-Machines#stopping-the-fleet-of-virtual-machines). Make sure that no jobs are running before stopping the virtual machines.
@@ -50,6 +59,40 @@ Then import the virtual machine in ci.aar using the command below. Remember to r
 
 ```bash
 tart import ~/Desktop/ci.aar ci
+```
+
+Finally, remove the archive from host machine B.
+
+```
+rm ~/Desktop/ci.aar
+```
+
+## Advanced Flow for Importing the Virtual Machine
+
+We can update the virtual machines without any downtime by following the instructions below.
+
+Open the Terminal to import the image. Make sure to choose a name that does not collapse with the name of your existing image, e.g. if your current image is named "ci" then choose "ci-new".
+
+```bash
+tart import ~/Desktop/ci.aar ci-new
+```
+
+Now remove the old image named. Remember to replace the name with the name of your virtual machine. This is safe to do even if there are virtual machines running as they are operating on a cloned image.
+
+```bash
+tart delete ci
+```
+
+Then clone the newly imported image to rename it to match the name of the old image.
+
+```bash
+tart clone ci-new ci
+```
+
+Then remove the imported image.
+
+```bash
+tart delete ci-new
 ```
 
 Finally, remove the archive from host machine B.
