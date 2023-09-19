@@ -96,44 +96,48 @@ Install [SwiftLint](https://github.com/realm/SwiftLint) by running the following
 brew install swiftlint
 ```
 
-#### 7. Install Ruby using RVM
+#### 7 Install asdf
 
-We use [RVM](https://rvm.io) to manage the Ruby version used by the virtual machine. First we install [GnuPG](https://gnupg.org) as we will need that in a second.
+We use [asdf](https://asdf-vm.com) to manage the runtime versions of Ruby and Node. Install it by following [the official instructions](https://asdf-vm.com/guide/getting-started.html#_2-download-asdf). As of writing this, the official instructions are to run a shell command which contains the latest version number of asdf and as such is not suitable to be included in this guide.
+
+#### 7. Install Ruby using asdf
+
+We use [asdf](https://asdf-vm.com) to manage the Ruby version used by the virtual machine. Start by adding the Ruby plugin to asdf.
 
 ```bash
-brew install gpg
+asdf plugin install ruby
 ```
 
-Then we add RVM's GPG keys.
+Then install the latest stable version of Ruby. In this case we install Ruby 3.2.2.
 
 ```bash
-gpg --keyserver keyserver.ubuntu.com --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
+asdf install ruby 3.2.2
 ```
 
-Then we can install RVM by running the following command.
+Make sure the installed version is selected globally.
 
 ```bash
-curl -sSL https://get.rvm.io | bash -s stable
+asdf global ruby 3.2.2
 ```
 
-And finally we can install the latest stable version of Ruby. In this case we install Ruby 3.2.0.
+#### 8. Install Node using asdf
+
+We use [asdf](https://asdf-vm.com) to manage the Node version used by the virtual machine. Start by adding the Node plugin to asdf.
 
 ```bash
-rvm install 3.2.0
+asdf plugin install nodejs
 ```
 
-#### 8. Install Node with NVM
-
-We use [NVM](https://github.com/nvm-sh/nvm) to manage the Node version used by the virtual machine. Install NVM by running the following command.
+Then install the latest stable version of Node. In this case we install Node 18.18.0.
 
 ```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+asdf install nodejs 18.18.0
 ```
 
-The install the latest stable version of Node. In this case we install Node 18.13.0.
+Make sure the installed version is selected globally.
 
 ```bash
-nvm install 18.13.0
+asdf global nodejs 18.18.0
 ```
 
 #### 9. Install fastlane
