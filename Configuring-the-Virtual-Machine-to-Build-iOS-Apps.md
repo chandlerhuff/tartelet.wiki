@@ -58,10 +58,10 @@ brew install aria2
 
 #### 4. Install the latest version of Xcode
 
-Use xcodes to install the latest version of Xcode. The command below installs Xcode 14.2. Remember to replace the version number with the version you wish to install.
+Use xcodes to install the latest version of Xcode. The command below installs Xcode 15. Remember to replace the version number with the version you wish to install.
 
 ```bash
-xcodes install 14.2
+xcodes install 15.0
 ```
 
 > **ℹ️ Note**
@@ -71,7 +71,13 @@ xcodes install 14.2
 Then make the installed version the default by running the following command. Once again, replace the version number with the version of Xcode you installed.
 
 ```bash
-xcodes select 14.2
+xcodes select 15.0
+```
+
+Finally, install the relevant runtimes. For example, you may want to install the iOS 17 runtime.
+
+```bash
+xcodes runtimes install "iOS 17.0"
 ```
 
 #### 5. Install SwiftLint
