@@ -142,7 +142,7 @@ The settings should look as in the screenshot below.
 
 It is unnecessary for the virtual machine to start the screen saver or turn off the display so we disable it.
 
-1. Navigate to the "Lock Screen" pane in the System Settings app..
+1. Navigate to the "Lock Screen" pane in the System Settings app.
 2. Select "Never" for the "Start Screen Saver when inactive" setting.
 3. Select "Never" for the "Turn off display when inactive" setting.
 
