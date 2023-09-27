@@ -182,7 +182,30 @@ ssh github.com
 
 The select "yes" when asked to confirm.
 
-#### 14. Install the Worldwide Developer Relations - G3 certificate
+#### 14. Configure Git with a username and email
+
+Configure the Git installation with a username and email. This is used when committing changes from the runner.
+
+Start by configuring the username.
+
+```bash
+git config --global user.name <name>
+```
+
+Then configure the email.
+
+```bash
+git config --global user.email <email>
+```
+
+We use the following information at Shape.
+
+|Field|Value|
+|-|-|
+|Name|runner|
+|Email|runner@shape.dk|
+
+#### 15. Install the Worldwide Developer Relations - G3 certificate
 
 The Worldwide Developer Relations - G3 certificate is needed by all iOS developers to sign apps. Follow the steps below to install the. certificate.
 
