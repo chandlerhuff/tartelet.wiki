@@ -24,6 +24,9 @@ Tart exports the virtual machine as an [Apple Archive](https://developer.apple.c
 
 While still connected to host machine A, we can now use the `scp` command to securely copy the archive to host machine B.
 
+> ⚠️ **Important**  
+> At Shape we have asked MacStadium to place our machines in a private PVLAN to ensure that our machines can communicate with each other. By default, MacStadium machines are placed in a community VLAN that prevents machines from communicating with each other but MacStadium can move machines to a private VLAN free of charge upon request.
+
 ```bash
 scp ~/Desktop/ci.aar runner@b:~/Desktop/ci.aar
 ```
