@@ -187,7 +187,6 @@ Remove all applications from the Dock except Finder. Then add System Settings an
 <a href="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/administrator-dock.png?raw=true" target="_blank"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/setting-up-a-host-machine/administrator-dock.png?raw=true" alt="The dock of the administrator account" width="400" /></a>
 </div>
 
-
 #### 12. Remove recent applications from the Dock
 
 Keep the Dock clean by removing recent applications. Follow the steps below to remove recent applications from the Dock.
@@ -244,6 +243,14 @@ Edit the lines to look as below.
 root            ALL = (ALL) ALL
 runner          ALL=(ALL:ALL) ALL
 %admin          ALL = (ALL) ALL
+```
+
+#### 13. Reduce DHCP lease time
+
+[As recommended in Tart's FAQ](https://tart.run/faq/#changing-the-default-dhcp-lease-time) we will reduce the DHCP lease time from 86,400 seconds (one day) to avoid exhausting the DHCP server's pool of IP Addresses. We reduce it to 7200 seconds (two hours).
+
+```bash
+sudo defaults write /Library/Preferences/SystemConfiguration/com.apple.InternetSharing.default.plist bootpd -dict DHCPLeaseTimeSecs -int 7200
 ```
 
 ### Configuring the Runner account
