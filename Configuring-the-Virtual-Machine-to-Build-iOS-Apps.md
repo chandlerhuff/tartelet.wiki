@@ -80,7 +80,7 @@ Finally, install the relevant runtimes. For example, you may want to install the
 xcodes runtimes install "iOS 17.0"
 ```
 
-#### 5. Install SwiftLint
+#### 5. Install xcbeautify
 
 Install [xcbeautify](https://github.com/tuist/xcbeautify) by running the following command.
 
