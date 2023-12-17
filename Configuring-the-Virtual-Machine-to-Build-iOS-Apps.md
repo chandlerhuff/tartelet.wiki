@@ -104,7 +104,15 @@ Install asdf by following [the official instructions](https://asdf-vm.com/guide/
 
 #### 7. Install Ruby using asdf
 
-We use [asdf](https://asdf-vm.com) to manage the Ruby version used by the virtual machine. Start by adding the Ruby plugin to asdf.
+We use [asdf](https://asdf-vm.com) to manage the Ruby version used by the virtual machine.
+
+Start by adding the dependencies of Ruby as per [this issue in asdf-vm/asdf-ruby](https://github.com/asdf-vm/asdf-ruby/issues/198#issue-787772964) repository.
+
+```bash
+brew install zlib readline libyaml libffi
+```
+
+Then add the Ruby plugin to asdf.
 
 ```bash
 asdf plugin add ruby
