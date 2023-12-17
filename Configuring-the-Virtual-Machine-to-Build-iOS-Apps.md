@@ -166,6 +166,14 @@ brew install jq
 brew install git-lfs
 ```
 
+#### 12. Install GitHub CLI
+
+[GitHub CLI](https://cli.github.com) is used for performing operations towards GitHub.
+
+```bash
+brew install gh
+```
+
 #### 12. Install ImageMagick
 
 [ImageMagick](https://imagemagick.org) is used to edit images. Install it by running the following command.
