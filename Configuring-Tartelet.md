@@ -46,7 +46,7 @@ Uses the `tart` CLI's `create` command to create a virtual machine. When creatin
 For example, run the following command to create a virtual machine named `runner` with macOS 13.2.1 and a disk of 80 GB.
 
 ```bash
-tart create runner --disk-size=80 --from-ipsw=https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-48346/EFF99C1E-C408-4E7A-A448-12E1468AF06C/UniversalMac_13.2.1_22D68_Restore.ipsw
+tart create runner --disk-size=120 --from-ipsw=https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-48346/EFF99C1E-C408-4E7A-A448-12E1468AF06C/UniversalMac_13.2.1_22D68_Restore.ipsw
 ```
 
 This will take a couple of minutes since IPSW files are around 12.5 GB and that needs to be downloaded.
