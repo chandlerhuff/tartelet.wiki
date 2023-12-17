@@ -174,7 +174,7 @@ brew install git-lfs
 brew install gh
 ```
 
-#### 12. Install ImageMagick
+#### 13. Install ImageMagick
 
 [ImageMagick](https://imagemagick.org) is used to edit images. Install it by running the following command.
 
@@ -182,7 +182,7 @@ brew install gh
 brew install imagemagick
 ```
 
-#### 13. Add GitHub's hostname to ~/.ssh/known_hosts
+#### 14. Add GitHub's hostname to ~/.ssh/known_hosts
 
 Make sure GitHub's hostname is added to ~/.ssh/known_hosts by running the following command. This ensures that the machine can clone repositories when running a job.
 
@@ -192,7 +192,7 @@ ssh github.com
 
 The select "yes" when asked to confirm.
 
-#### 14. Configure Git with a username and email
+#### 15. Configure Git with a username and email
 
 Configure the Git installation with a username and email. This is used when committing changes from the runner.
 
@@ -215,7 +215,7 @@ We use the following information at Shape.
 |Name|runner|
 |Email|runner@shape.dk|
 
-#### 15. Install the Worldwide Developer Relations - G3 certificate
+#### 16. Install the Worldwide Developer Relations - G3 certificate
 
 The Worldwide Developer Relations - G3 certificate is needed by all iOS developers to sign apps. Follow the steps below to install the. certificate.
 
