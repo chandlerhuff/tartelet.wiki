@@ -98,7 +98,9 @@ brew install swiftlint
 
 #### 7 Install asdf
 
-We use [asdf](https://asdf-vm.com) to manage the runtime versions of Ruby and Node. Install it by following [the official instructions](https://asdf-vm.com/guide/getting-started.html#_2-download-asdf). As of writing this, the official instructions are to run a shell command which contains the latest version number of asdf and as such is not suitable to be included in this guide.
+We use [asdf](https://asdf-vm.com) to manage the runtime versions of Ruby and Node.
+
+Install asdf by following [the official instructions](https://asdf-vm.com/guide/getting-started.html#_2-download-asdf). As of writing this, the official instructions are to run a shell command which contains the latest version number of asdf and as such is not suitable to be included in this guide.
 
 #### 7. Install Ruby using asdf
 
