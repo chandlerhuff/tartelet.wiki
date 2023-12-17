@@ -153,7 +153,17 @@ The settings should look as shown in the screenshot below.
 <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/lock-screen-settings.png?raw=true" alt="Lock Screen settings showing the two settings mentioned being set to Never" width="400" />
 </div>
 
-#### 6. Enable passwordless sudo
+#### 7. Disable showing suggested and recent apps in the Dock
+
+1. Navigate to the Desktop & Dock pane in the System Settings app
+2. Disable the "Show suggested and recent apps in Dock" setting.
+
+#### 8. Disable clicking wallpaper to reveal desktop
+
+1. Navigate to the Desktop & Dock pane in the System Settings app
+2. Set the "Click wallpaper to reveal desktop" setting to "Only in Stage Manager".
+
+#### 9. Enable passwordless sudo
 
 Jobs performed by the runner will likely need to run actions as sudo. Since jobs are running in an ephemeral virtual machine, it is safe to enable passwordless sudo. Furthermore, this aligns with the behavior of GitHub's runners.
 
@@ -163,7 +173,7 @@ Jobs performed by the runner will likely need to run actions as sudo. Since jobs
 4. Change the line to this: `%admin          ALL = (ALL) NOPASSWD: ALL`
 5. Save the file and quit the editor.
 
-#### 5. Configure the GitHub Actions runner to start on boot
+#### 10. Configure the GitHub Actions runner to start on boot
 
 Next up we will configure the virtual machine to automatically start the GitHub Actions runner when the virtual machine has booted. Tartelet bundles a `start.command` script that downloads the GitHub Actions runner and configures it with the GitHub credentials provided in the [Adding the GitHub Credentials](https://github.com/shapehq/tartelet/wiki/Configuring-Tartelet#adding-the-github-credentials) section of this article. In order for this script to be run on startup, we add it as a Login Item on the virtual machine.
 
@@ -184,7 +194,7 @@ The screenshots below show where the start.command file is located and how the L
 <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/select-start-command.png?raw=true" alt="Finder window showing the location of the start.command file" width="400" /> <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/login-items.png?raw=true" alt="The list of Login Items after the start.command has been selected" width="400" />
 </div>
 
-#### 6. Shutdown the virtual machine
+#### 11. Shutdown the virtual machine
 
 The virtual machine is now configured to start a GitHub Actions runner and we can shut it down.
 
