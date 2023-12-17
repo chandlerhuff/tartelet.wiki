@@ -107,7 +107,7 @@ Install asdf by following [the official instructions](https://asdf-vm.com/guide/
 We use [asdf](https://asdf-vm.com) to manage the Ruby version used by the virtual machine. Start by adding the Ruby plugin to asdf.
 
 ```bash
-asdf plugin install ruby
+asdf plugin add ruby
 ```
 
 Then install the latest stable version of Ruby. In this case we install Ruby 3.2.2.
@@ -127,7 +127,7 @@ asdf global ruby 3.2.2
 We use [asdf](https://asdf-vm.com) to manage the Node version used by the virtual machine. Start by adding the Node plugin to asdf.
 
 ```bash
-asdf plugin install nodejs
+asdf plugin add nodejs
 ```
 
 Then install the latest stable version of Node. In this case we install Node 18.18.0.
