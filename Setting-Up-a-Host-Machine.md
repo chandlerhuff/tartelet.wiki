@@ -86,7 +86,7 @@ Changing the name of the machine makes it easier to identify the machine, for ex
 
 #### 4. Create a new account named "runner"
 
-Create an account named "runner" through the Users & Groups pane in System Settings. It is important that this is a standard account, that is, it should not be an administrator. We will use this account to run the Tartelet application.
+Create an account named "runner" through the Users & Groups pane in System Settings. This can be a standard account; that is, it does not need to be an administrator account. We will use this account to run the Tartelet application.
 
 The account details are listed below.
 
