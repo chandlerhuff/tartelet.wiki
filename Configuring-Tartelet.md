@@ -173,34 +173,43 @@ Jobs performed by the runner will likely need to run actions as sudo. Since jobs
 4. Change the line to this: `%admin          ALL = (ALL) NOPASSWD: ALL`
 5. Save the file and quit the editor.
 
-#### 10. Configure the GitHub Actions runner to start on boot
+#### 10. Enable Remote Login
 
-Next up we will configure the virtual machine to automatically start the GitHub Actions runner when the virtual machine has booted. Tartelet bundles a `start.command` script that downloads the GitHub Actions runner and configures it with the GitHub credentials provided in the [Adding the GitHub Credentials](https://github.com/shapehq/tartelet/wiki/Configuring-Tartelet#adding-the-github-credentials) section of this article. In order for this script to be run on startup, we add it as a Login Item on the virtual machine.
+We will enable Remote Login to allow the host machine to SSH into the virtual machine through Tartelet to set up and start the GitHub Actions runner.
 
-1. Select the General pane in the System Settings app.
-2. Select Login Items.
-3. Select the plus to add a Login Item.
-4. Navigate to the file on the disk. It is stored in My Shared Files/Resources/start.command. The My Shared Files drive should be located on the left-hand side of the Finder window.
-
-> **💡 Tip**
->
-> My Shared Files is a virtual drive that is mounted on the virtual machine. Tartelet adds the start.command file to this drive when creating the runner.
->
-> You can provide your own resources to the runner through this drive by selecting "Virtual Machine" and then "Open Resources" in Tartelet's menu bar.
-
-The screenshots below show where the start.command file is located and how the Login Items should look when they are properly configured.
+1. Navigate to the "General" pane in the System Settings app.
+2. Select "Sharing".
+3. Enable" "Remote Login".
 
 <div align="center">
-<img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/select-start-command.png?raw=true" alt="Finder window showing the location of the start.command file" width="400" /> <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/login-items.png?raw=true" alt="The list of Login Items after the start.command has been selected" width="400" />
+<img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/remote-login-enabled.png?raw=true" alt="System Settings window showing Remote Login enabled" width="400" />
 </div>
 
 #### 11. Shutdown the virtual machine
 
-The virtual machine is now configured to start a GitHub Actions runner and we can shut it down.
+The virtual machine is now configured and we can shut it down.
 
 1. Close all running apps and windows.
 2. Select the Apple logo in the menu bar.
 3. Select "Shut Down" from the menu.
+
+#### 12. Add SSH credentials to Tartelet
+
+Finally, we will add the credentials of the runner account to Tartelet so that it can SSH into the virtual machine to configure and start the GitHub Actions runner. 
+
+1. Navigate to the "Virtual Machine" pane in Tartelet's settings.
+2. Scroll down to the SSH section.
+3. Enter the username and password of the virtual machine's macOS account.
+
+If you have followed this guide meticulously, you should enter the following username and password.
+
+|Username|Password|
+|-|-|
+|`runner`|`runner`|
+
+<div align="center">
+<img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/ssh-credentials.png?raw=true" alt="Tartelet's settings showing the user entering the SSH username and password" width="400" />
+</div>
 
 ## Next Steps
 
