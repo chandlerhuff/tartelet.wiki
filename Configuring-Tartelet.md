@@ -203,9 +203,10 @@ Finally, we will add the credentials of the runner account to Tartelet so that i
 
 If you have followed this guide meticulously, you should enter the following username and password.
 
-|Username|Password|
+|Field|Value|
 |-|-|
-|`runner`|`runner`|
+|Username|`runner`|
+|Password|`runner`|
 
 <div align="center">
 <img src="https://github.com/shapehq/tartelet/blob/main/wiki/configuring-tartelet/ssh-credentials.png?raw=true" alt="Tartelet's settings showing the user entering the SSH username and password" width="400" />
