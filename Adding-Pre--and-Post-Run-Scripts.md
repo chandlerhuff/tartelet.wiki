@@ -1,10 +1,3 @@
-> [!CAUTION]
-> Pre- and post-run scripts are not supported as of version 0.8.0 of Tartelet.
-> 
-> Due to changes introduced in 0.8.0, the support for pre- and post-run scripts has to be revisited. As we are not currently using these scripts at Shape, it has not been a priority to support them. If there is demand for the pre- and post-run scripts then we are happy to consider ways that they can be supported in a future version of Tartelet.
-
-***
-
 Tartelet can be configured to run a pre- and post-run script for every job that the GitHub Actions runner in a virtual machine executes.
 
 The pre- and post-run scripts are run by the GitHub Actions runner but in order for the runner to pick up the scripts, they must be transferred from your host machine to the the virtual machines each time the virtual machine is created. Follow the steps below to add a pre- or post-run script to the virtual machines.
