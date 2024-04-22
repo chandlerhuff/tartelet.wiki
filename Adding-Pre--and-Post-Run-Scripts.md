@@ -7,27 +7,25 @@ The pre- and post-run scripts are run by the GitHub Actions runner but in order 
 The first thing you should do is to ensure that the virtual machines are not running by selecting Tartelet's menu bar item and then selecting "Stop".
 
 <div align="center">
-<a href="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/stop-virtual-machines.png?raw=true"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/stop-virtual-machines.png?raw=true" alt="Screenshot of the menu presented by selecting Tartelet's menu bar item with the Stop menu item highlighted." width="350" /></a>
+<a href="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/stop-virtual-machines.png?raw=true"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/stop-virtual-machines.png?raw=true" alt="Screenshot of the menu presented by selecting Tartelet's menu bar item with the Stop menu item highlighted." width="300" /></a>
 </div>
 
-#### 2. Open the resources folder
+#### 2. Edit virtual machine
 
-Select Tartelet's menu bar item again and then select "Open Resources". This will open a Finder window that containing one or two files. These files are not important right now.
+Select Tartelet's menu bar item again and then select "Edit Virtual Machine". This will open the virtual machine.
 
-The folder is located at `~/Library/Application Support/dk.shape.Tartelet/Virtual Machine Resources` but may not exist if you have not run the virtual machines yet. Opening the folder through the "Open Resources" menu bar item ensures that it exists.
+#### 3. Create the ~/.tartelet folder
 
-<div align="center">
-<a href="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/open-resources.png?raw=true"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/open-resources.png?raw=true" alt="Screenshot of the menu presented by selecting Tartelet's menu bar item with the Open Resources menu item highlighted." width="350" /></a> <a href="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/resources-without-scripts.png?raw=true"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/resources-without-scripts.png?raw=true" alt="Screenshot of the Finder window presented after selecting Open Resources." width="350" /></a>
-</div>
+Open Finder or the Terminal to create a folder at `~/.tartelet` if it does not already exist.
 
-#### 3. Create your pre- and/or post-run scripts in the folder
+#### 4. Add your pre- and/or post-run scripts in the folder
 
-Finally, create to your pre- and/or post-run run scripts in the folder. It is key that your scripts are named as Tartelet expects. See the table below for the expected names.
+Finally, add to your pre- and/or post-run run scripts in the `~/.tartelet`. It is key that your scripts are named as Tartelet expects. See the table below for the expected names.
 
-|Phase|Filename|
+|Phase|File Path|
 |-|-|
-|Pre-run|`pre-run.sh`|
-|Post-run|`post-run.sh`|
+|Pre-run|`~/.tartelet/pre-run.sh`|
+|Post-run|`~/.tartelet/post-run.sh`|
 
 For the sake of this example, we will create the two following two scripts.
 
@@ -44,7 +42,7 @@ echo "🏁 The job has ended."
 ```
 
 <div align="center">
-<a href="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/resources-with-scripts.png?raw=true"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/resources-with-scripts.png?raw=true" alt="Screenshot of the folder containing the two scripts." width="450" /></a>
+<a href="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/virtual-machine-with-scripts.png?raw=true"><img src="https://github.com/shapehq/tartelet/blob/main/wiki/adding-pre-and-post-run-scripts/virtual-machine-with-scripts.png?raw=true" alt="Screenshot of the folder containing the two scripts." width="450" /></a>
 </div>
 
 #### 4. Test that it works
