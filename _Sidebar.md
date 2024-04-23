@@ -7,7 +7,7 @@
 - [[Installing Tartelet|Installing Tartelet]]
 - [[Configuring Tartelet|Configuring Tartelet]]
 - [[Starting the Virtual Machines|Starting the Virtual Machines]]
-- [[Adding Pre- and Post-Run Scripts|Adding Pre- and Post-Run Scripts]]
+- [[Executing Scripts|Executing Scripts]]
 
 ## ⚡️ Advanced
 
