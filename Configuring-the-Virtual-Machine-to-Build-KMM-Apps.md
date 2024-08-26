@@ -1,6 +1,6 @@
 After going through the [[Configuring the Virtual Machine to Build iOS Apps|Configuring the Virtual Machine to Build iOS Apps]] article, you may follow the steps below to enable the virtual machines to build [Kotlin Multiplatform﻿](https://kotlinlang.org/docs/multiplatform.html) apps, or more specifically, Kotlin Multiplatform Mobile apps.
 
-1. Install Java Runtime
+#### 1. Install Java Runtime
 
 We install OpenJDK's JDK in order to make the Java Runtime available to the system. This can be installed using Homebrew.
 
