@@ -10,7 +10,7 @@ Note that this involves erasing the recovery volume to ensure the container can 
 4. SSH into the virtual machine with `ssh runner@{IP_ADDRESS}`.
 5. Run `diskutil repairDisk disk0` on the virtual machine.
 6. Shut down the virtual machine.
-7. Run the virtual machine in recovery mode with `tart run my-vm —recovery`.
+7. Run the virtual machine in recovery mode with `tart run my-vm —-recovery`.
 
 ### In the virtual machine running in recovery mode
 
