@@ -16,6 +16,7 @@ Tartelet makes it a breeze to manage up to two GitHub Actions runners in ephemer
 - [[Updating Software Installed on a Virtual Machine|Updating Software Installed on a Virtual Machine]]
 - [[Copying a Virtual Machine|Copying a Virtual Machine]]
 - [[Setting Up a Host Machine|Setting Up a Host Machine]]
+- [[Increasing the virtual machine's disk|Increasing the virtual machine's disk]]
 
 ## 🗯️ Terminology
 
