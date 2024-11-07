@@ -10,14 +10,15 @@ Tartelet will automatically register the virtual machine as a runner on a GitHub
 
 1. Create a GitHub App on your organization or account. This can be done by under "Developer settings" in your organization's or your personal settings or by following [this link](https://github.com/settings/apps) when creating the GitHub app on a personal account or the following link when creating the GitHub app on an organization: [https://github.com/organizations/{YOUR_ORGANIZATION_NAME}/settings/apps](https://github.com/organizations/{YOUR_ORGANIZATION_NAME}/settings/apps). Remember to change the link to include the name of your organization if needed.
 2. When creating the GitHub App, the required permissions depend on whether you are creating the app for an organization or a personal account. Organizations should enable the `Organization: Self-hosted runners (Read and write)` permission and personal accounts should enable both the `Repository: Administration (Read and Write)` and `Repository: Metadata (Read-only)` permissions.
-3. Select "Generate a private key". Tartelet will use this to send authorized requests to the API. The generated key should automatically be downloaded.
-4. Transfer the generated private key to your host machine. If you are using VNC, the private key can be dragged on top of the VNC window to transfer it.
-5. Launch Tartelet, open its settings, and select the GitHub pane.
-6. Select the Runner Scope that is relevant to you. Select "Organization" for organizations and "Repository" for personal accounts that wish to install runners on a specific repository.
-7. Fill in either your organization name or the name of your account and the repository you wish to install the runners on.
-7. Fill in the app ID. This can be found under the GitHub app that you just created.
-8. Select the private key file. The file is stored securely in the keychain of the host machine.
-9. Make sure to delete the transferred private key from the host machine.
+3. Install the GitHub app on your organization.
+4. Select "Generate a private key". Tartelet will use this to send authorized requests to the API. The generated key should automatically be downloaded.
+5. Transfer the generated private key to your host machine. If you are using VNC, the private key can be dragged on top of the VNC window to transfer it.
+6. Launch Tartelet, open its settings, and select the GitHub pane.
+7. Select the Runner Scope that is relevant to you. Select "Organization" for organizations and "Repository" for personal accounts that wish to install runners on a specific repository.
+8. Fill in either your organization name or the name of your account and the repository you wish to install the runners on.
+9. Fill in the app ID. This can be found under the GitHub app that you just created.
+10. Select the private key file. The file is stored securely in the keychain of the host machine.
+11. Make sure to delete the transferred private key from the host machine.
 
 When everything is configured correctly, the settings should look similar to the screenshot below.
 
